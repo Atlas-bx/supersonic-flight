@@ -1,0 +1,14 @@
+{
+  "required": true,
+  "package": "com.example.supersonic.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "GameRendererMixin",
+    "HumanoidModelMixin",
+    "PlayerRenderStateMixin",
+    "PlayerRendererMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

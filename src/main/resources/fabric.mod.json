@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "supersonic",
+  "version": "${version}",
+  "name": "Supersonic Flight",
+  "description": "Hold Shift while flying to accelerate, break the sound barrier, and race toward light speed in a Superman pose.",
+  "authors": ["You"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.example.supersonic.SupersonicClient"]
+  },
+  "mixins": ["supersonic.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.16.10",
+    "minecraft": "~1.21.4",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
